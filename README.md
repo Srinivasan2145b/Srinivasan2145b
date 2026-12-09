@@ -7,18 +7,18 @@
 <br/>
 
 <a href="https://github.com/Srinivasan2145b">
-  <img src="https://img.shields.io/badge/GitHub-Srinivasan2145b-111111?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Srinivasan2145b-161b22?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/srinivasan-v-075555251/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Srinivasan2145b&label=PROFILE+VIEWS&color=39FF14&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Srinivasan2145b&label=PROFILE+VIEWS&color=161b22&labelColor=161b22&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/01-ABOUT_ME-39FF14?style=flat-square&labelColor=111111" alt="About me"/>
+## 01 // ABOUT ME
 
 I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cybersecurity and Artificial Intelligence**.
 
@@ -30,7 +30,7 @@ I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cyb
 
 ---
 
-## <img src="https://img.shields.io/badge/02-TECH_STACK-39FF14?style=flat-square&labelColor=111111" alt="Tech stack"/>
+## 02 // TECH STACK
 
 **Programming**
 <br/>
@@ -40,8 +40,8 @@ I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cyb
 <br/>
 <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" alt="Systems tools"/>
 <br/>
-<img src="https://img.shields.io/badge/Nmap-111111?style=flat-square&logo=windowsterminal&logoColor=39FF14" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Wireshark-111111?style=flat-square&logo=wireshark&logoColor=39FF14" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/Nmap-161b22?style=flat-square&logo=windowsterminal&logoColor=39FF14" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=39FF14" alt="Wireshark"/>
 
 **Web and Development Tools**
 <br/>
@@ -49,13 +49,13 @@ I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cyb
 
 **AI / Machine Learning**
 <br/>
-<img src="https://img.shields.io/badge/Machine_Learning-111111?style=flat-square&logo=scikitlearn&logoColor=39FF14" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Random_Forest-111111?style=flat-square&logo=python&logoColor=39FF14" alt="Random Forest"/>
-<img src="https://img.shields.io/badge/Data_Analysis-111111?style=flat-square&logo=pandas&logoColor=39FF14" alt="Data Analysis"/>
+<img src="https://img.shields.io/badge/Machine_Learning-161b22?style=flat-square&logo=scikitlearn&logoColor=39FF14" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Random_Forest-161b22?style=flat-square&logo=python&logoColor=39FF14" alt="Random Forest"/>
+<img src="https://img.shields.io/badge/Data_Analysis-161b22?style=flat-square&logo=pandas&logoColor=39FF14" alt="Data Analysis"/>
 
 ---
 
-## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-39FF14?style=flat-square&labelColor=111111" alt="Featured projects"/>
+## 03 // FEATURED PROJECTS
 
 ### 🛡️ FraudShield AI
 **Machine Learning | Python | Random Forest**
@@ -66,14 +66,14 @@ A credit-card transaction fraud detection application that analyses transaction 
 - Fraud predictions and risk-score insights
 - Built and tested with a synthetic dataset of 5,000 transactions
 
-[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-39FF14?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/Srinivasan2145b/FraudShield_AI_Project)
+[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-161b22?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/Srinivasan2145b/FraudShield_AI_Project)
 
 ### 🎣 AI-Powered Phishing Detection
 **Cybersecurity | AI-assisted detection**
 
 A cybersecurity project focused on identifying potentially malicious phishing content.
 
-[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-39FF14?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/Srinivasan2145b/AI-Phishing-Detection)
+[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-161b22?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/Srinivasan2145b/AI-Phishing-Detection)
 
 ### 🔐 DNAcrypt
 **Cryptography | Web Application**
@@ -82,7 +82,7 @@ A web application focused on DNA-based encryption and decryption.
 
 ---
 
-## <img src="https://img.shields.io/badge/04-GITHUB_ANALYTICS-39FF14?style=flat-square&labelColor=111111" alt="GitHub analytics"/>
+## 04 // GITHUB ANALYTICS
 
 <div align="center">
 
@@ -99,23 +99,23 @@ A web application focused on DNA-based encryption and decryption.
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Srinivasan2145b&bg_color=0d1117&color=39FF14&line=39FF14&point=ffffff&area=true&hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Srinivasan2145b&theme=github-compact&hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/05-LET'S_CONNECT-39FF14?style=flat-square&labelColor=111111" alt="Let's connect"/>
+## 05 // LET'S CONNECT
 
 <div align="center">
 
 I'm always interested in learning, collaborating and building useful technology.
 
 <a href="https://www.linkedin.com/in/srinivasan-v-075555251/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="Connect on LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="Connect on LinkedIn"/>
 </a>
 <a href="https://github.com/Srinivasan2145b">
-  <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=39FF14" alt="Follow on GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github&logoColor=39FF14" alt="Follow on GitHub"/>
 </a>
 
 <br/><br/>
