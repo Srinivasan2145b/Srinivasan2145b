@@ -99,7 +99,7 @@ A web application focused on DNA-based encryption and decryption.
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Srinivasan2145b&theme=github-compact&hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Srinivasan2145b&theme=github-compact&hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
 
 </div>
 
