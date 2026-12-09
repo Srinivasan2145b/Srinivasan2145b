@@ -18,7 +18,7 @@
 
 ---
 
-## 01 // ABOUT ME
+## <img src="https://img.shields.io/badge/01-ABOUT_ME-CCFF99?style=flat-square&labelColor=111111" alt="About me"/>
 
 I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cybersecurity and Artificial Intelligence**.
 
@@ -30,7 +30,7 @@ I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cyb
 
 ---
 
-## 02 // TECH STACK
+## <img src="https://img.shields.io/badge/02-TECH_STACK-CCFF99?style=flat-square&labelColor=111111" alt="Tech stack"/>
 
 **Programming**
 <br/>
@@ -55,7 +55,7 @@ I'm **Srinivasan**, a technology enthusiast focused on the intersection of **Cyb
 
 ---
 
-## 03 // FEATURED PROJECTS
+## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-CCFF99?style=flat-square&labelColor=111111" alt="Featured projects"/>
 
 ### 🛡️ FraudShield AI
 **Machine Learning | Python | Random Forest**
@@ -82,7 +82,7 @@ A web application focused on DNA-based encryption and decryption.
 
 ---
 
-## 04 // GITHUB ANALYTICS
+## <img src="https://img.shields.io/badge/04-GITHUB_ANALYTICS-CCFF99?style=flat-square&labelColor=111111" alt="GitHub analytics"/>
 
 <div align="center">
 
@@ -105,7 +105,7 @@ A web application focused on DNA-based encryption and decryption.
 
 ---
 
-## 05 // LET'S CONNECT
+## <img src="https://img.shields.io/badge/05-LET%27S_CONNECT-CCFF99?style=flat-square&labelColor=111111" alt="Let's connect"/>
 
 <div align="center">
 
